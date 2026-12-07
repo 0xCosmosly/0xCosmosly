@@ -6,6 +6,7 @@ Just a dude making stuff for myself, then sharing it openly. 🤙
 Websites, apps, and other larger projects.
 - ⚡️ **[Harness Sync](https://github.com/0xCosmosly/harness-sync)** - Native macOS menu bar companion for tracking AI credits, token burn velocity, and synchronizing coding agent harnesses (OpenCode, Pi, OMP) across Macs via iCloud with zero API keys needed.
 - 📺 **[Situation Monitor](https://github.com/0xCosmosly/situation-monitor)** - A lightweight Chrome extension that arranges multiple live video feeds into a neat, private command center grid.
+- 🔦 **[Brightness Sync](https://github.com/0xCosmosly/brightness-sync)** - Lightweight macOS menu bar companion to MonitorControl that syncs MacBook and external monitor brightness to the last brightness set across both on connect, without dimming on unplug.
 
 ### Skills
 Lightweight agent-friendly instructions usable in Hermes, OpenClaw, etc.
