@@ -1,5 +1,5 @@
 # Hi, I'm Ray
-Just a dude making stuff for myself, then sharing it openly. 🤙
+Just making stuff for myself then open sourcing it. 🤙
 
 ## Repos
 ### Projects
