@@ -5,19 +5,19 @@ Just making stuff for myself then open sourcing it. 🤙
 ### Projects
 Websites, apps, and other larger projects.
 - ⚡️ **[Harness Sync](https://github.com/0xCosmosly/harness-sync)** - macOS menu bar app that tracks live AI credit balances, token burn runway, and syncs coding agent harnesses (OpenCode, Pi, OMP, T3, Claude Code, DeepSeek, Paseo) across Macs via iCloud.
-- 📺 **[Situation Monitor](https://github.com/0xCosmosly/situation-monitor)** - A lightweight Chrome extension that arranges multiple live video feeds into a neat, private command center grid.
-- 🔦 **[Brightness Sync](https://github.com/0xCosmosly/brightness-sync)** - Lightweight macOS menu bar companion to MonitorControl that syncs MacBook and external monitor brightness to the last brightness set across both on connect, without dimming on unplug.
+- 📺 **[Situation Monitor](https://github.com/0xCosmosly/situation-monitor)** - Chrome extension that arranges up to 16 live video feeds into a private multi-view grid inside a single tab.
+- 🔦 **[Monitor Control Sync](https://github.com/0xCosmosly/brightness-sync)** - macOS menu bar app (formerly Brightness Sync) that syncs your MacBook and external monitor to the last brightness you set, without dimming on unplug.
 
 ### Skills
-Lightweight agent-friendly instructions usable in Hermes, OpenClaw, etc.
-- 🪤 **[Spam Decoy](https://github.com/0xCosmosly/spam-decoy)** - An agent AI skill that intercepts spam texts and engages scammers with a time-wasting fake persona.
-- 🔖 **[X Bookmarks Digest](https://github.com/0xCosmosly/x-bookmarks-digest)** - An AI agent skill that transforms your X (Twitter) bookmarks into an actionable to-do list.
-- 🎵 **[Sonos YT Music](https://github.com/0xCosmosly/sonos-ytmusic)** - Play YouTube Music on Sonos via direct SOAP commands.
+Lightweight agent-friendly instructions usable in Hermes, OpenClaw, and Claude Code.
+- 🪤 **[Spam Decoy](https://github.com/0xCosmosly/spam-decoy)** - OpenClaw AI agent skill and macOS daemon that spots scam texts, asks for your approval, and wastes scammers' time with a fake persona.
+- 🔖 **[X Bookmarks Digest](https://github.com/0xCosmosly/x-bookmarks-digest)** - AI agent skill and Python CLI that fetches your X (Twitter) bookmarks and turns them into an actionable to-do digest.
+- 🎵 **[Sonos YT Music](https://github.com/0xCosmosly/sonos-ytmusic)** - AI agent skill and Python CLI that searches YouTube via `yt-dlp` and plays audio directly on your Sonos speakers over local UPnP/SOAP.
 
 ### Userscripts
 Small browser scripts that fix everyday annoyances.
-- 🚫 **[Hide Google AI Overview](https://github.com/0xCosmosly/hide-google-ai-overview)** - Tampermonkey userscript that strips AI overviews out of your Google search results.
-- ✨ **[Default Neon High](https://github.com/0xCosmosly/default-neon-high)** - Lightweight userscript that switches Google Gemini to 4 Neon at High thinking level on launch, while respecting manual changes. Tailored for the Google AI Pro plan.
+- 🚫 **[Hide Google AI Overview](https://github.com/0xCosmosly/hide-google-ai-overview)** - Tampermonkey userscript that removes Google's AI Overview block and the "Ask anything" box from search results, leaving the real links.
+- ✨ **[Default Neon High](https://github.com/0xCosmosly/default-neon-high)** - Tampermonkey userscript that auto-selects Gemini 4 Neon at High thinking level on every new tab, with no clicks or API key.
 
 ---
 *"Mostly breaking things until they work."*
