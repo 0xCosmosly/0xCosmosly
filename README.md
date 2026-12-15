@@ -5,7 +5,7 @@ Just making stuff for myself then open sourcing it. 🤙
 ### Projects
 Websites, apps, and other larger projects.
 - ⚡️ **[Harness Sync](https://github.com/0xCosmosly/harness-sync)** - macOS menu bar app that tracks live AI credit balances, token burn runway, and syncs coding agent harnesses (OpenCode, Pi, OMP, T3, Claude Code, DeepSeek, Paseo) across Macs via iCloud.
-- 📊 **[Harness Sync Usage](https://github.com/0xCosmosly/harness-sync-usage)** - Paseo plugin for macOS that shows live AI credit balances, burn rate, and runway from Harness Sync, and syncs Paseo's sidebar layout across Macs.
+  - 📊 **[Harness Sync Usage](https://github.com/0xCosmosly/harness-sync-usage)** - Paseo plugin for macOS that shows live AI credit balances, burn rate, and runway from Harness Sync, and syncs Paseo's sidebar layout across Macs.
 - 📺 **[Situation Monitor](https://github.com/0xCosmosly/situation-monitor)** - Chrome extension that arranges up to 16 live video feeds into a private multi-view grid inside a single tab.
 - 🔦 **[Monitor Control Sync](https://github.com/0xCosmosly/brightness-sync)** - macOS menu bar app (formerly Brightness Sync) that syncs your MacBook and external monitor to the last brightness you set, without dimming on unplug.
 
