@@ -2,6 +2,8 @@
 Making stuff for myself and open sourcing it. 🤙
 
 ## Repos
+These projects aren't specific to the platforms named in the sections — the writing uses keywords to stay agent- and search-optimized for discoverability.
+
 ### Projects
 Websites, apps, and other larger projects.
 - ⚡️ **[Harness Sync](https://github.com/0xCosmosly/harness-sync)** - macOS menu bar app that tracks live AI credit balances, token burn runway, and syncs coding agent harnesses (OpenCode, Pi, OMP, T3, Claude Code, DeepSeek, Paseo) across Macs via iCloud.
