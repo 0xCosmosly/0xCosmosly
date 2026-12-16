@@ -1,5 +1,5 @@
 # Hi, I'm Ray
-Mking stuff for myself and open sourcing it. 🤙
+Making stuff for myself and open sourcing it. 🤙
 
 ## Repos
 ### Projects
@@ -11,7 +11,7 @@ Websites, apps, and other larger projects.
 ### Plugins
 Extensions and add-ons for Paseo.
 - 📊 **[Harness Sync Usage](https://github.com/0xCosmosly/harness-sync-usage)** - Paseo plugin for macOS that shows live AI credit balances, burn rate, and runway from Harness Sync, and syncs Paseo's sidebar layout across Macs.
-- 🗜️ **[Auto Compact](https://github.com/0xCosmosly/paseo-auto-compact)** - Paseo plugin that automatically runs `/compact` on long chats before context fills up, across any AI provider.
+- 🗜️ **[Auto Compact](https://github.com/0xCosmosly/paseo-auto-compact)** - Paseo plugin that automatically runs `/compact` on long chats before context fills up, across any AI provider. ([Paseo Plugin](https://paseo.sh/plugins/0xcosmosly/auto-compact))
 
 ### Skills
 Lightweight agent-friendly instructions usable in Hermes, OpenClaw, and Claude Code.
@@ -21,8 +21,8 @@ Lightweight agent-friendly instructions usable in Hermes, OpenClaw, and Claude C
 
 ### Userscripts
 Small browser scripts that fix everyday annoyances.
-- 🚫 **[Hide Google AI Overview](https://github.com/0xCosmosly/hide-google-ai-overview)** - Tampermonkey userscript that removes Google's AI Overview block and the "Ask anything" box from search results, leaving the real links.
-- ✨ **[Default Neon High](https://github.com/0xCosmosly/default-neon-high)** - Tampermonkey userscript that auto-selects Gemini 4 Neon at High thinking level on every new tab, with no clicks or API key.
+- 🚫 **[Hide Google AI Overview](https://github.com/0xCosmosly/hide-google-ai-overview)** - Tampermonkey userscript that removes Google's AI Overview block and the "Ask anything" box from search results, leaving the real links. ([Greasy Fork](https://greasyfork.org/en/scripts/574951-google-search-minus-ai))
+- ✨ **[Default Neon High](https://github.com/0xCosmosly/default-neon-high)** - Tampermonkey userscript that auto-selects Gemini 4 Neon at High thinking level on every new tab, with no clicks or API key. ([Greasy Fork](https://greasyfork.org/en/scripts/574950-default-neonhigh))
 
 ---
 *"Mostly breaking things until they work."*
