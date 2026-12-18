@@ -4,7 +4,7 @@ Making stuff for myself and open sourcing it. 🤙
 ## Repos
 ### Projects
 Websites, apps, and other larger projects.
-- ⚡️ **[API Tracker](https://github.com/0xCosmosly/api-tracker)** - macOS menu bar app that tracks live AI credit balances, token burn runway, and the Scriptable iPhone widget across Macs via iCloud, split from Harness Sync.
+- ⚡️ **[API Tracker](https://github.com/0xCosmosly/api-tracker)** - macOS menu bar app that tracks live AI credit balances, token burn runway, and the Scriptable iPhone widget across Macs via iCloud.
 - 📺 **[Situation Monitor](https://github.com/0xCosmosly/situation-monitor)** - Chrome and Brave browser extension that arranges up to 16 live video feeds into a private multi-view grid inside a single tab.
 - 🔦 **[Monitor Control Sync](https://github.com/0xCosmosly/brightness-sync)** - macOS menu bar companion app for MonitorControl (formerly Brightness Sync) that syncs your MacBook and external monitor to the last brightness you set, without dimming on unplug.
 
