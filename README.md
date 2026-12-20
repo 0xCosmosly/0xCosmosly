@@ -26,32 +26,7 @@ Small browser scripts that fix everyday annoyances.
 
 ## Top Coworkers
 
-<table>
-<tr>
-<td valign="top" width="50%">
-
-### Models
-Most-used models by total tokens.
-1. 🔵 **Gemini 3.8 Flash** - 4.01B tokens
-2. 🟣 **DeepSeek V4.1 Flash** - 3.79B tokens
-3. 🟠 **Claude Opus 5.5** - 2.24B tokens
-4. 🟢 **Gemini 4 Hydrogen** - 814M tokens
-5. 🔴 **GLM-5.3** - 345M tokens
-
-</td>
-<td valign="top" width="50%">
-
-### Harnesses
-Most-used coding-agent harnesses by total tokens.
-1. 🔵 **Antigravity** - 5.01B tokens
-2. 🟢 **OpenCode** - 2.76B tokens
-3. 🟠 **Claude Code** - 2.71B tokens
-4. 🟣 **OMP** - 2.01B tokens
-5. 🟡 **Codex** - 193M tokens
-
-</td>
-</tr>
-</table>
+<img src="assets/top-coworkers.svg" alt="Top Coworkers: top 5 models and coding-agent harnesses by total tokens" width="760">
 
 ---
 *"Mostly breaking things until they work."*
