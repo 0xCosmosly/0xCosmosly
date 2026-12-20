@@ -41,5 +41,6 @@ Most-used coding-agent harnesses by total tokens.
 3. 🟠 **Claude Code** - 2.71B tokens
 4. 🟣 **OMP** - 2.01B tokens
 5. 🟡 **Codex** - 193M tokens
+
 ---
 *"Mostly breaking things until they work."*
