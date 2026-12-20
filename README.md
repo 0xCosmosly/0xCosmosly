@@ -28,15 +28,18 @@ Small browser scripts that fix everyday annoyances.
 
 ### Models
 Most-used models by total tokens.
-1. 🔵 **Gemini 3.8 Flash N** // 3,069,585,669 tokens
-2. 🟠 **Claude Opus 5.5** // 2,236,406,795 tokens
-3. 🟣 **DeepSeek V4.1 Flash** // 2,181,075,744 tokens
+1. 🔵 **Gemini 3.8 Flash** - 4.01B tokens
+2. 🟣 **DeepSeek V4.1 Flash** - 3.79B tokens
+3. 🟠 **Claude Opus 5.5** - 2.24B tokens
+4. 🟢 **Gemini 4 Hydrogen** - 814M tokens
+5. 🔴 **GLM-5.3** - 345M tokens
 
 ### Harnesses
 Most-used coding-agent harnesses by total tokens.
-1. 🔵 **Antigravity** // 5,008,487,140 tokens
-2. 🟢 **OpenCode** // 2,755,134,066 tokens
-3. 🟠 **Claude Code** // 2,711,015,761 tokens
-
+1. 🔵 **Antigravity** - 5.01B tokens
+2. 🟢 **OpenCode** - 2.76B tokens
+3. 🟠 **Claude Code** - 2.71B tokens
+4. 🟣 **OMP** - 2.01B tokens
+5. 🟡 **Codex** - 193M tokens
 ---
 *"Mostly breaking things until they work."*
