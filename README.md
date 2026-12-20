@@ -24,5 +24,19 @@ Small browser scripts that fix everyday annoyances.
 - 🚫 **[Hide Google AI Overview](https://github.com/0xCosmosly/hide-google-ai-overview)** - Userscript for Tampermonkey, Violentmonkey, and Greasemonkey that removes Google's AI Overview block and the "Ask anything" box from search results, leaving the real links. ([Greasy Fork](https://greasyfork.org/en/scripts/574951-google-search-minus-ai))
 - ✨ **[Default Neon High](https://github.com/0xCosmosly/default-neon-high)** - Userscript for Tampermonkey, Violentmonkey, and Greasemonkey on the Gemini web app that auto-selects Gemini 4 Neon at High thinking level on every new tab, with no clicks or API key. ([Greasy Fork](https://greasyfork.org/en/scripts/574950-default-neonhigh))
 
+## Top Coworkers
+
+### Models
+Most-used models by total tokens.
+1. 🔵 **Gemini 3.8 Flash N** // 3,069,585,669 tokens
+2. 🟠 **Claude Opus 5.5** // 2,236,406,795 tokens
+3. 🟣 **DeepSeek V4.1 Flash** // 2,181,075,744 tokens
+
+### Harnesses
+Most-used coding-agent harnesses by total tokens.
+1. 🔵 **Antigravity** // 5,008,487,140 tokens
+2. 🟢 **OpenCode** // 2,755,134,066 tokens
+3. 🟠 **Claude Code** // 2,711,015,761 tokens
+
 ---
 *"Mostly breaking things until they work."*
