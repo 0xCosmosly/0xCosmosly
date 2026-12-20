@@ -10,6 +10,10 @@ Input JSON:
   "harnesses":  [{"name": "Antigravity", "tokens": "7.8B tokens", "icon": "antigravity"}, ...]
 }
 
+Uncensored / abliterated / derestricted / heretic model variants are filtered out
+and never rendered. Filter them before picking the top 5 so the next eligible
+model fills the slot.
+
 Usage:
   python3 render_top_coworkers.py data.json --out-dir ./assets
 Writes top-coworkers.svg.
@@ -19,6 +23,7 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import re
 from pathlib import Path
 
 WIDTH = 760
@@ -34,6 +39,11 @@ BG = "#ffffff"
 FG = "#1f2328"
 MUTED = "#59636e"
 ICON = "#6e7781"
+
+# Never show uncensored / abliterated / derestricted model variants.
+EXCLUDED_MODEL_PATTERN = re.compile(
+    r"uncensored|abliterated|derestricted|heretic", re.IGNORECASE
+)
 
 # Monochrome marks used natively by Paseo's sidebar/provider icons, plus
 # Simple Icons (CC0) for DeepSeek. Each entry returns SVG inner markup.
@@ -120,7 +130,13 @@ def icon_svg(icon: str, x: float, y: float, size: float, color: str) -> str:
 
 
 def render(data: dict) -> str:
-    models = data.get("models", [])
+    # Safety net: excluded model variants never reach the SVG. Callers should
+    # already filter them before taking the top 5 and backfill the next model.
+    models = [
+        item
+        for item in data.get("models", [])
+        if not EXCLUDED_MODEL_PATTERN.search(str(item.get("name", "")))
+    ][:5]
     harnesses = data.get("harnesses", [])
     rows = max(len(models), len(harnesses), 1)
     height = int(ROW_START_Y + (rows - 1) * ROW_STEP + 26)
