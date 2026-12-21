@@ -21,7 +21,7 @@ Lightweight agent-friendly instructions usable across AI agent platforms.
 
 ### Userscripts
 Small browser scripts that fix everyday annoyances.
-- 🚫 **[Hide Google AI Overview](https://github.com/0xCosmosly/hide-google-ai-overview)** - Userscript for Tampermonkey, Violentmonkey, and Greasemonkey that removes Google's AI Overview block and the "Ask anything" box from search results, leaving the real links. ([Greasy Fork](https://greasyfork.org/en/scripts/574951-google-search-minus-ai))
+- 🚫 **[Hide Google AI Overview](https://github.com/0xCosmosly/hide-google-ai-overview)** - Tampermonkey userscript that removes Google's AI Overview block and the "Ask anything" box from search results, leaving the real links. ([Greasy Fork](https://greasyfork.org/en/scripts/574951-google-search-minus-ai))
 - ✨ **[Default Neon High](https://github.com/0xCosmosly/default-neon-high)** - Userscript for Tampermonkey, Violentmonkey, and Greasemonkey on the Gemini web app that auto-selects Gemini 4 Neon at High thinking level on every new tab, with no clicks or API key. ([Greasy Fork](https://greasyfork.org/en/scripts/574950-default-neonhigh))
 
 ## Top Coworkers
