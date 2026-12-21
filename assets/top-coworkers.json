@@ -1,16 +1,16 @@
 {
   "models": [
     {"name": "Gemini 3.8 Flash", "tokens": "8.61B tokens", "icon": "gemini"},
-    {"name": "DeepSeek V4.1 Flash", "tokens": "6.17B tokens", "icon": "deepseek"},
+    {"name": "DeepSeek V4.1 Flash", "tokens": "6.89B tokens", "icon": "deepseek"},
     {"name": "Claude Opus 5.5", "tokens": "2.42B tokens", "icon": "claude"},
     {"name": "Gemini 4 Hydrogen", "tokens": "822M tokens", "icon": "gemini"},
     {"name": "GLM-5.3", "tokens": "574M tokens", "icon": "zai"}
   ],
   "harnesses": [
     {"name": "Antigravity", "tokens": "7.8B tokens", "icon": "antigravity"},
-    {"name": "OpenCode", "tokens": "6.07B tokens", "icon": "opencode"},
+    {"name": "OpenCode", "tokens": "6.74B tokens", "icon": "opencode"},
     {"name": "Claude Code", "tokens": "2.92B tokens", "icon": "claude"},
-    {"name": "OMP", "tokens": "2.41B tokens", "icon": "omp"},
+    {"name": "OMP", "tokens": "2.47B tokens", "icon": "omp"},
     {"name": "Hermes", "tokens": "1.72B tokens", "icon": "hermes"}
   ]
 }
