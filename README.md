@@ -12,7 +12,8 @@ Websites, apps, and other larger projects.
 ### Plugins
 Extensions and add-ons for existing platforms.
 - 🗜️ **[Auto Compact](https://github.com/0xCosmosly/paseo-auto-compact)** - Paseo plugin that automatically runs `/compact` on long chats before context fills up, across any AI provider. ([Paseo Plugin](https://paseo.sh/plugins/0xcosmosly/auto-compact))
-- 📊 **[API Tracker Usage](https://github.com/0xCosmosly/api-tracker-usage)** - Paseo plugin for macOS that shows live AI credit balances, burn rate, and runway from API Tracker and keeps sidebar layout in sync across Macs.
+- 📊 **[API Tracker Usage](https://github.com/0xCosmosly/api-tracker-usage)** - Paseo plugin for macOS that shows live AI credit balances, burn rate, and runway from API Tracker and keeps sidebar layout in sync across Macs. ([Paseo Plugin](https://paseo.sh/plugins/0xcosmosly/api-tracker-usage))
+- ✅ **[Magic To-Do List](https://github.com/0xCosmosly/magic-to-do-list)** - Paseo plugin that bookmarks chat moments and lets Full Auto add and complete important finished turns in a todo checklist in the right sidebar. ([Paseo Plugin](https://paseo.sh/plugins/0xcosmosly/chat-todos))
 
 ### Skills
 Lightweight agent-friendly instructions usable across AI agent platforms.
